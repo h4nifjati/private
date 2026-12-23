@@ -2,11 +2,11 @@
 [24Dec2026 03:54:17.159] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Oracle Corporation Java HotSpot(TM) 64-Bit Server VM 25.0.1+8-LTS-27
 [24Dec2026 03:54:17.163] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 25.0.1 by Oracle Corporation; OS Windows 10 arch amd64 version 10.0
 [24Dec2026 03:54:17.790] [main/INFO] [Sodium-GraphicsAdapterProbe/]: Searching for graphics cards...
-[24Dec2026 03:54:17.891] [main/INFO] [Sodium-GraphicsAdapterProbe/]: Found graphics adapter: AdapterInfo{vendor=RAHASIA, description='RAHASIA', adapterType=0x0000032B, openglIcdFilePath='GPT_GORENG.exe', openglIcdVersion=0}
+[24Dec2026 03:54:17.891] [main/INFO] [Sodium-GraphicsAdapterProbe/]: Found graphics adapter: AdapterInfo{vendor=REVIDIA RENDER GRAPHICS EXTREMELY X8099, description='A Render Graphics Extremely Fast', adapterType=0x0000032B, openglIcdFilePath='D:/REVIDIA/resources/opengl_11.dll', openglIcdVersion=11.21.22}
 [24Dec2026 03:54:17.897] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
 [24Dec2026 03:54:17.971] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6
 [24Dec2026 03:54:18.184] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6
-[24Dec2026 03:54:18.422] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: RAHASIA
+[24Dec2026 03:54:18.422] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: REVIDIA RENDER GRAPHICS EXTREMELY X8099
 [24Dec2026 03:54:18.493] [main/INFO] [CrashAssistantJarInJarHelper/]: Launching CrashAssistantApp (CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.jar)
 [24Dec2026 03:54:21.177] [main/INFO] [CustomSkinLoader Bootstrap/]: Loaded CustomSkinLoader Bootstrap transformation service with 4 other service(s)
 [24Dec2026 03:54:21.329] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/D:/Drive_1/Download/PolyMC-Windows-Portable-7.0/libraries/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar%23177!/ Service=ModLauncher Env=CLIENT
