@@ -2,7 +2,7 @@
 [24Dec2026 03:54:17.159] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Oracle Corporation Java HotSpot(TM) 64-Bit Server VM 25.0.1+8-LTS-27
 [24Dec2026 03:54:17.163] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 25.0.1 by Oracle Corporation; OS Windows 10 arch amd64 version 10.0
 [24Dec2026 03:54:17.790] [main/INFO] [Sodium-GraphicsAdapterProbe/]: Searching for graphics cards...
-[24Dec2026 03:54:17.891] [main/INFO] [Sodium-GraphicsAdapterProbe/]: Found graphics adapter: AdapterInfo{vendor=RAHASIA, description='RAHASIA', adapterType=0x0000032B, openglIcdFilePath='C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_f9f9b511de214fd8\ig9icd64.dll', openglIcdVersion=27.20.100.9316}
+[24Dec2026 03:54:17.891] [main/INFO] [Sodium-GraphicsAdapterProbe/]: Found graphics adapter: AdapterInfo{vendor=RAHASIA, description='RAHASIA', adapterType=0x0000032B, openglIcdFilePath='GPT_GORENG.exe', openglIcdVersion=0}
 [24Dec2026 03:54:17.897] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
 [24Dec2026 03:54:17.971] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6
 [24Dec2026 03:54:18.184] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6
